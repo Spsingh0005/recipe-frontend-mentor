@@ -1,0 +1,145 @@
+@font-face {
+    font-family: "outfit";
+    src: url("./assets/fonts/outfit/Outfit-VariableFont_wght.ttf") format("truetype");
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: "young_serif";
+    src: url("./assets/fonts/young-serif/YoungSerif-Regular.ttf") format("truetype");
+    font-weight: normal;
+    font-style: normal;
+}
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    color: #6e6d69;
+}
+
+body {
+    background-color: #f3e5d8;
+}
+
+.container {
+    width: 50%;
+    min-height: 100vh;
+    margin: 2rem auto 0;
+    border-radius: 10px;
+    padding: 2rem;
+    background-color: whitesmoke;
+    display: flex;
+    gap: 1rem;
+    flex-direction: column;
+}
+
+#dish_img {
+    width: 100%;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+h1 {
+    font-family: young_serif;
+}
+
+.heading_des_wrapper h1 {
+    font-family: young_serif;
+    font-size: 3rem;
+    margin: 20px 0;
+    color: black;
+}
+
+.heading_des_wrapper p {
+    font-family: outfit;
+    font-size: 1rem;
+}
+
+.preparation_wrapper {
+    padding: 2rem;
+    background-color: #fff7fc;
+    font-family: outfit;
+}
+
+.preparation_wrapper h3 {
+    margin: 10px -1rem;
+    color: #7a3653;
+    font-size: 1.5rem;
+}
+
+.preparation_wrapper ul li::marker {
+    color: #7a3653;
+}
+
+ul li,
+ol li {
+    margin: 10px 0;
+    font-size: 1rem;
+    padding-left: 20px;
+}
+
+.ingredients_wrapper {
+    padding: 1rem;
+    font-family: outfit;
+}
+
+.wrapper {
+    padding: 1rem;
+    font-family: outfit;
+}
+
+h2 {
+    font-family: young_serif;
+    font-size: 2rem;
+    margin: 20px -1rem;
+    color: #80422d;
+    font-weight: 500;
+}
+
+.line {
+    height: 1px;
+    width: 100%;
+}
+
+ul li::marker,
+ol li::marker {
+    color: #80422d;
+}
+
+.nutrition_wrapper {
+    font-family: outfit;
+    font-size: 1rem;
+    padding: 1rem;
+}
+
+.nutrition_wrapper p {
+    margin-left: -1rem;
+}
+
+.nutrition_table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 1rem;
+    font-size: 16px;
+    color: #5a3c2e;
+    font-size: 1.1rem;
+}
+
+.nut_val {
+    color: #5a3c2e;
+    font-weight: 800;
+}
+
+.nutrition_table td {
+    padding: 10px 0;
+    border: none;
+    border-bottom: 1px solid #ddd;
+}
+
+.nutrition_table td.value {
+    font-weight: bold;
+    text-align: right;
+    color: black;
+}
